@@ -1,0 +1,9 @@
+{
+  "name": "ai-health-assistant-for-refugees",
+  "version": "1.0.0",
+  "description": "AI-powered multilingual virtual health assistant for refugees featuring symptom triage, explainable guidance, and a humanitarian clinic locator.",
+  "private": true,
+  "dependencies": {
+    "fuse.js": "^7.1.0"
+  }
+}
